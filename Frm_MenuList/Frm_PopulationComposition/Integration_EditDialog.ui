@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Integration_EditDialog</class>
+ <widget class="QDialog" name="Integration_EditDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1200</width>
+    <height>800</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>编辑产品信息</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QTabWidget" name="tabWidget">
+     <property name="currentIndex">
+      <number>0</number>
+     </property>
+     <widget class="QWidget" name="basicInfoTab">
+      <attribute name="title">
+       <string>基本信息</string>
+      </attribute>
+      <layout class="QFormLayout" name="formLayout">
+       <item row="0" column="0">
+        <widget class="QLabel" name="productIdLabel">
+         <property name="text">
+          <string>产品ID：</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="productIdEdit"/>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="productNameLabel">
+         <property name="text">
+          <string>产品名称：</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QLineEdit" name="productNameEdit"/>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="imagePathLabel">
+         <property name="text">
+          <string>产品图片：</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="1">
+        <layout class="QHBoxLayout" name="horizontalLayout">
+         <item>
+          <widget class="QLineEdit" name="imagePathEdit"/>
+         </item>
+         <item>
+          <widget class="QPushButton" name="browseImageButton">
+           <property name="text">
+            <string>浏览</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item row="3" column="0">
+        <widget class="QLabel" name="companyLabel">
+         <property name="text">
+          <string>定制公司：</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <widget class="QLineEdit" name="companyEdit"/>
+       </item>
+       <item row="4" column="0">
+        <widget class="QLabel" name="createTimeLabel">
+         <property name="text">
+          <string>创建时间：</string>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="1">
+        <widget class="QLineEdit" name="createTimeEdit"/>
+       </item>
+       <item row="5" column="0">
+        <widget class="QLabel" name="integrationModelLabel">
+         <property name="text">
+          <string>一体机型号：</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="1">
+        <widget class="QLineEdit" name="integrationModelEdit"/>
+       </item>
+       <item row="6" column="0">
+        <widget class="QLabel" name="descriptionLabel">
+         <property name="text">
+          <string>产品描述：</string>
+         </property>
+        </widget>
+       </item>
+       <item row="6" column="1">
+        <widget class="QTextEdit" name="descriptionEdit"/>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="compositionTab">
+      <attribute name="title">
+       <string>产品组成</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayout_2">
+       <item>
+        <layout class="QHBoxLayout" name="horizontalLayout_2">
+         <item>
+          <widget class="QPushButton" name="addComponentBtn">
+           <property name="text">
+            <string>添加组件</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="editComponentBtn">
+           <property name="text">
+            <string>编辑组件</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="deleteComponentBtn">
+           <property name="text">
+            <string>删除组件</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="horizontalSpacer">
+           <property name="orientation">
+            <enum>Qt::Horizontal</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>40</width>
+             <height>20</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+         <item>
+          <widget class="QPushButton" name="saveCompositionBtn">
+           <property name="text">
+            <string>保存组成</string>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">background-color: #4CAF50; color: white; font-weight: bold;</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QTableView" name="compositionTableView"/>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="projectTab">
+      <attribute name="title">
+       <string>应用项目</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayout_3">
+       <item>
+        <layout class="QHBoxLayout" name="horizontalLayout_3">
+         <item>
+          <widget class="QPushButton" name="addProjectBtn">
+           <property name="text">
+            <string>添加项目</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="editProjectBtn">
+           <property name="text">
+            <string>编辑项目</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="deleteProjectBtn">
+           <property name="text">
+            <string>删除项目</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="horizontalSpacer_2">
+           <property name="orientation">
+            <enum>Qt::Horizontal</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>40</width>
+             <height>20</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+         <item>
+          <widget class="QPushButton" name="saveProjectBtn">
+           <property name="text">
+            <string>保存项目</string>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">background-color: #2196F3; color: white; font-weight: bold;</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QTableView" name="projectTableView"/>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="productDetailTab">
+      <attribute name="title">
+       <string>产品详情</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayout_4">
+       <item>
+        <widget class="QScrollArea" name="scrollArea">
+         <property name="widgetResizable">
+          <bool>true</bool>
+         </property>
+         <widget class="QWidget" name="scrollAreaWidgetContents">
+          <property name="geometry">
+           <rect>
+            <x>0</x>
+            <y>0</y>
+            <width>1162</width>
+            <height>1000</height>
+           </rect>
+          </property>
+          <layout class="QFormLayout" name="formLayout_2">
+           <item row="0" column="0">
+            <widget class="QLabel" name="hardwareConfigLabel">
+             <property name="text">
+              <string>硬件配置：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="1">
+            <widget class="QTextEdit" name="hardwareConfigEdit"/>
+           </item>
+           <item row="1" column="0">
+            <widget class="QLabel" name="softwareConfigLabel">
+             <property name="text">
+              <string>软件配置：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QTextEdit" name="softwareConfigEdit"/>
+           </item>
+           <item row="2" column="0">
+            <widget class="QLabel" name="interfaceTypesLabel">
+             <property name="text">
+              <string>接口类型：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="1">
+            <widget class="QLineEdit" name="interfaceTypesEdit"/>
+           </item>
+           <item row="3" column="0">
+            <widget class="QLabel" name="protectionLevelLabel">
+             <property name="text">
+              <string>防护等级：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="1">
+            <widget class="QLineEdit" name="protectionLevelEdit"/>
+           </item>
+           <item row="4" column="0">
+            <widget class="QLabel" name="operatingTemperatureLabel">
+             <property name="text">
+              <string>工作温度：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="4" column="1">
+            <widget class="QLineEdit" name="operatingTemperatureEdit"/>
+           </item>
+           <item row="5" column="0">
+            <widget class="QLabel" name="operatingHumidityLabel">
+             <property name="text">
+              <string>工作湿度：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="5" column="1">
+            <widget class="QLineEdit" name="operatingHumidityEdit"/>
+           </item>
+           <item row="6" column="0">
+            <widget class="QLabel" name="powerRequirementsLabel">
+             <property name="text">
+              <string>电源要求：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="6" column="1">
+            <widget class="QTextEdit" name="powerRequirementsEdit"/>
+           </item>
+           <item row="7" column="0">
+            <widget class="QLabel" name="weightDimensionsLabel">
+             <property name="text">
+              <string>重量尺寸：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="7" column="1">
+            <widget class="QTextEdit" name="weightDimensionsEdit"/>
+           </item>
+           <item row="8" column="0">
+            <widget class="QLabel" name="displaySpecLabel">
+             <property name="text">
+              <string>显示屏规格：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="8" column="1">
+            <widget class="QTextEdit" name="displaySpecEdit"/>
+           </item>
+           <item row="9" column="0">
+            <widget class="QLabel" name="touchTypeLabel">
+             <property name="text">
+              <string>触摸类型：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="9" column="1">
+            <widget class="QLineEdit" name="touchTypeEdit"/>
+           </item>
+           <item row="10" column="0">
+            <widget class="QLabel" name="batteryInfoLabel">
+             <property name="text">
+              <string>电池信息：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="10" column="1">
+            <widget class="QTextEdit" name="batteryInfoEdit"/>
+           </item>
+           <item row="11" column="0">
+            <widget class="QLabel" name="technicalParamsLabel">
+             <property name="text">
+              <string>技术参数：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="11" column="1">
+            <widget class="QTextEdit" name="technicalParamsEdit"/>
+           </item>
+           <item row="12" column="0">
+            <widget class="QLabel" name="designFeaturesLabel">
+             <property name="text">
+              <string>设计特点：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="12" column="1">
+            <widget class="QTextEdit" name="designFeaturesEdit"/>
+           </item>
+           <item row="13" column="0">
+            <widget class="QLabel" name="applicationScenariosLabel">
+             <property name="text">
+              <string>应用场景：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="13" column="1">
+            <widget class="QTextEdit" name="applicationScenariosEdit"/>
+           </item>
+           <item row="14" column="0">
+            <widget class="QLabel" name="maintenanceInfoLabel">
+             <property name="text">
+              <string>维护信息：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="14" column="1">
+            <widget class="QTextEdit" name="maintenanceInfoEdit"/>
+           </item>
+           <item row="15" column="0">
+            <widget class="QLabel" name="installationGuideLabel">
+             <property name="text">
+              <string>安装指南：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="15" column="1">
+            <widget class="QTextEdit" name="installationGuideEdit"/>
+           </item>
+           <item row="16" column="0">
+            <widget class="QLabel" name="operationManualLabel">
+             <property name="text">
+              <string>操作手册：</string>
+             </property>
+            </widget>
+           </item>
+           <item row="16" column="1">
+            <widget class="QTextEdit" name="operationManualEdit"/>
+           </item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="saveDetailBtn">
+         <property name="text">
+          <string>保存详情</string>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">background-color: #FF9800; color: white; font-weight: bold;</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+   <item>
+    <widget class="QDialogButtonBox" name="buttonBox">
+     <property name="orientation">
+      <enum>Qt::Horizontal</enum>
+     </property>
+     <property name="standardButtons">
+      <set>QDialogButtonBox::Cancel|QDialogButtonBox::Save</set>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>buttonBox</sender>
+   <signal>accepted()</signal>
+   <receiver>Integration_EditDialog</receiver>
+   <slot>accept()</slot>
+  </connection>
+  <connection>
+   <sender>buttonBox</sender>
+   <signal>rejected()</signal>
+   <receiver>Integration_EditDialog</receiver>
+   <slot>reject()</slot>
+  </connection>
+ </connections>
+</ui>

@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Software_SoftwareDetail</class>
+ <widget class="QDialog" name="Software_SoftwareDetail">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1200</width>
+    <height>800</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>软件详情</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayoutMain">
+   <item>
+    <widget class="QSplitter" name="splitter">
+     <property name="orientation">
+      <enum>Qt::Horizontal</enum>
+     </property>
+     
+     <!-- 左侧：基本信息和功能介绍 -->
+     <widget class="QWidget" name="leftWidget">
+      <layout class="QVBoxLayout" name="verticalLayoutLeft">
+       
+       <!-- 基本信息组 -->
+       <item>
+        <widget class="QGroupBox" name="basicInfoGroup">
+         <property name="title">
+          <string>基本信息</string>
+         </property>
+         <layout class="QGridLayout" name="gridLayoutBasic">
+          <item row="0" column="0">
+           <widget class="QLabel" name="labSoftwareId">
+            <property name="text">
+             <string>软件ID</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLineEdit" name="softwareIdEdit">
+            <property name="readOnly">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="2">
+           <widget class="QLabel" name="labSoftwareName">
+            <property name="text">
+             <string>软件名称</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="3">
+           <widget class="QLineEdit" name="softwareNameEdit">
+            <property name="readOnly">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          
+          <item row="1" column="0">
+           <widget class="QLabel" name="labAuthor">
+            <property name="text">
+             <string>作者</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QLineEdit" name="authorEdit">
+            <property name="readOnly">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="2">
+           <widget class="QLabel" name="labCurrentVersion">
+            <property name="text">
+             <string>当前版本</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="3">
+           <widget class="QLineEdit" name="currentVersionEdit">
+            <property name="readOnly">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          
+          <item row="2" column="0">
+           <widget class="QLabel" name="labCompilerEnv">
+            <property name="text">
+             <string>编译器环境</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="1" colspan="3">
+           <widget class="QLineEdit" name="compilerEnvEdit">
+            <property name="readOnly">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          
+          <item row="3" column="0">
+           <widget class="QLabel" name="labSoftwareType">
+            <property name="text">
+             <string>软件类型</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="1" colspan="3">
+           <widget class="QLineEdit" name="softwareTypeEdit">
+            <property name="readOnly">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       
+       <!-- 功能介绍组 -->
+       <item>
+        <widget class="QGroupBox" name="descriptionGroup">
+         <property name="title">
+          <string>功能介绍</string>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayoutDesc">
+          <item>
+           <widget class="QPlainTextEdit" name="descriptionEdit">
+            <property name="readOnly">
+             <bool>true</bool>
+            </property>
+            <property name="minimumSize">
+             <size>
+              <width>0</width>
+              <height>200</height>
+             </size>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       
+       <!-- 更改记录组 -->
+       <item>
+        <widget class="QGroupBox" name="changeRecordGroup">
+         <property name="title">
+          <string>更改记录</string>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayoutChange">
+          <item>
+           <widget class="QTableView" name="tableView">
+            <property name="alternatingRowColors">
+             <bool>true</bool>
+            </property>
+            <property name="minimumSize">
+             <size>
+              <width>0</width>
+              <height>150</height>
+             </size>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     
+     <!-- 右侧：图片展示区 -->
+     <widget class="QGroupBox" name="imageGroupBox">
+      <property name="title">
+       <string>软件截图</string>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>450</width>
+        <height>0</height>
+       </size>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayoutImage">
+       <!-- 图片工具栏将在代码中动态添加 -->
+       
+       <!-- 图片容器 -->
+       <item>
+        <widget class="QScrollArea" name="imageScrollArea">
+         <property name="widgetResizable">
+          <bool>true</bool>
+         </property>
+         <widget class="QWidget" name="imageContainer">
+          <property name="geometry">
+           <rect>
+            <x>0</x>
+            <y>0</y>
+            <width>430</width>
+            <height>500</height>
+           </rect>
+          </property>
+         </widget>
+        </widget>
+       </item>
+       
+       <!-- 图片索引显示 -->
+       <item>
+        <widget class="QLabel" name="imageIndexLabel">
+         <property name="text">
+          <string>暂无图片</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+         <property name="styleSheet">
+          <string>font-size: 12px; color: #666; padding: 5px; background-color: #f5f5f5;</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+   
+   <!-- 底部关闭按钮 -->
+   <item>
+    <widget class="QFrame" name="frameButtons">
+     <property name="frameShape">
+      <enum>QFrame::StyledPanel</enum>
+     </property>
+     <layout class="QHBoxLayout" name="horizontalLayoutButtons">
+      <item>
+       <spacer name="horizontalSpacerButtons">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnClose">
+        <property name="minimumSize">
+         <size>
+          <width>100</width>
+          <height>30</height>
+         </size>
+        </property>
+        <property name="text">
+         <string>关闭</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>btnClose</sender>
+   <signal>clicked()</signal>
+   <receiver>Software_SoftwareDetail</receiver>
+   <slot>close()</slot>
+  </connection>
+ </connections>
+</ui>

@@ -1,0 +1,40 @@
+<RCC>
+    <qresource prefix="/">
+        <file>image/PNG1.png</file>
+        <file>image/PNG2.png</file>
+        <file>image/PNG3.png</file>
+        <file>image/PNG4.png</file>
+        <file>image/PNG5.png</file>
+        <file>image/PNG6.png</file>
+        <file>image/PNG7.png</file>
+        <file>image/PNG8.png</file>
+        <file>image/PNG9.png</file>
+        <file>image/PNG10.png</file>
+        <file>image/PNG11.png</file>
+        <file>image/PNG12.png</file>
+        <file>image/PNG13.png</file>
+        <file>image/LED.png</file>
+        <file>image/LED1.png</file>
+        <file>image/LED2.png</file>
+        <file>image/LED3.png</file>
+        <file>image/LED4.png</file>
+        <file>image/close.png</file>
+        <file>image/error.png</file>
+        <file>image/open.png</file>
+        <file>image/AVIC.png</file>
+        <file>image/AVIC-Logo.jpg</file>
+        <file>image/logo.ico</file>
+        <file>image/AVIC.ico</file>
+        <file>image/main_about.png</file>
+        <file>image/main_company.png</file>
+        <file>image/main_config.png</file>
+        <file>image/main_data.png</file>
+        <file>image/main_exit.png</file>
+        <file>image/main_help.png</file>
+        <file>image/main_main.png</file>
+        <file>image/main_person.png</file>
+        <file>image/pause.png</file>
+        <file>image/player.png</file>
+        <file>Styles.qss</file>
+    </qresource>
+</RCC>

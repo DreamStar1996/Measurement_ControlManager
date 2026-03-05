@@ -1,0 +1,112 @@
+/* 主窗口样式 */
+QMainWindow {
+    background: white;
+}
+
+/* 登录窗口容器 */
+#loginContainer {
+    background: white;
+}
+
+/* 左侧面板 - 蓝紫渐变背景，白色文字 */
+#leftPanel {
+    background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1, 
+                               stop:0 #667eea, stop:1 #764ba2);
+}
+
+#leftPanel QLabel {
+    color: white;
+}
+
+#titleLabel {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#subtitleLabel {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* 右侧面板 - 白色背景，黑色文字 */
+#rightPanel {
+    background: white;
+}
+
+#rightPanel QLabel {
+    color: black;
+}
+
+#loginTitle {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* 输入框 - 右侧样式 */
+#rightPanel QLineEdit {
+    background: white;
+    border: 1px solid #d1d5db;
+    padding: 10px;
+    color: black;
+    font-size: 14px;
+}
+
+#rightPanel QLineEdit:focus {
+    border: 1px solid #667eea;
+}
+
+/* 登录按钮 - 右侧样式 */
+#loginButton {
+    background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, 
+                               stop:0 #667eea, stop:1 #764ba2);
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    min-width: 100px;
+}
+
+#loginButton:hover {
+    background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, 
+                               stop:0 #5a6fd1, stop:1 #6a4199);
+}
+
+#loginButton:pressed {
+    background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, 
+                               stop:0 #4d5cb4, stop:1 #5d3785);
+}
+
+/* 记住我复选框 - 右侧样式 */
+#rightPanel QCheckBox {
+    color: #4b5563;
+    font-size: 12px;
+}
+
+#rightPanel QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+}
+
+#rightPanel QCheckBox::indicator:unchecked {
+    border: 1px solid #d1d5db;
+    background: white;
+}
+
+#rightPanel QCheckBox::indicator:checked {
+    border: 1px solid #667eea;
+    background: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, 
+                               stop:0 #667eea, stop:1 #764ba2);
+}
+
+/* 忘记密码链接 - 右侧样式 */
+#forgotPassword {
+    color: #6b7280;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+#forgotPassword:hover {
+    color: #667eea;
+    text-decoration: underline;
+}

@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>UpperLower_EditDialog</class>
+ <widget class="QDialog" name="UpperLower_EditDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1300</width>
+    <height>850</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>编辑工作原理</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+    QDialog {
+        background-color: #f5f6fa;
+    }
+    QTabWidget::pane {
+        border: 1px solid #bdc3c7;
+        border-radius: 4px;
+        background-color: white;
+    }
+    QTabBar::tab {
+        background-color: #ecf0f1;
+        padding: 10px 25px;
+        margin-right: 2px;
+        border-top-left-radius: 6px;
+        border-top-right-radius: 6px;
+        font-weight: bold;
+    }
+    QTabBar::tab:selected {
+        background-color: #3498db;
+        color: white;
+    }
+    QLineEdit, QTextEdit {
+        border: 1px solid #bdc3c7;
+        border-radius: 4px;
+        padding: 6px;
+        background-color: white;
+    }
+    QLineEdit:focus, QTextEdit:focus {
+        border-color: #3498db;
+    }
+    QPushButton {
+        border: 1px solid #bdc3c7;
+        border-radius: 5px;
+        padding: 8px 15px;
+        background-color: #ecf0f1;
+    }
+    QPushButton:hover {
+        background-color: #d5dbdb;
+    }
+    QTableView {
+        border: 1px solid #bdc3c7;
+        border-radius: 4px;
+        background-color: white;
+    }
+    QHeaderView::section {
+        background-color: #34495e;
+        color: white;
+        padding: 8px;
+        border: none;
+        font-weight: bold;
+    }
+   </string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="margin">
+    <number>15</number>
+   </property>
+   <item>
+    <widget class="QTabWidget" name="tabWidget">
+     <property name="currentIndex">
+      <number>0</number>
+     </property>
+     <!-- 基本信息Tab -->
+     <widget class="QWidget" name="basicInfoTab">
+      <attribute name="title">
+       <string>📋 基本信息</string>
+      </attribute>
+      <layout class="QFormLayout" name="formLayout">
+       <property name="fieldGrowthPolicy">
+        <enum>QFormLayout::ExpandingFieldsGrow</enum>
+       </property>
+       <property name="horizontalSpacing">
+        <number>20</number>
+       </property>
+       <property name="verticalSpacing">
+        <number>15</number>
+       </property>
+       <property name="margin">
+        <number>20</number>
+       </property>
+       <item row="0" column="0">
+        <widget class="QLabel" name="principleIdLabel">
+         <property name="text">
+          <string>原理ID：</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="principleIdEdit">
+         <property name="readOnly">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="principleNameLabel">
+         <property name="text">
+          <string>原理名称：</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QLineEdit" name="principleNameEdit"/>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="companyLabel">
+         <property name="text">
+          <string>定制公司：</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="1">
+        <widget class="QLineEdit" name="companyEdit"/>
+       </item>
+       <item row="3" column="0">
+        <widget class="QLabel" name="imagePathLabel">
+         <property name="text">
+          <string>原理图片：</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <layout class="QHBoxLayout" name="imagePathLayout">
+         <item>
+          <widget class="QLineEdit" name="imagePathEdit"/>
+         </item>
+         <item>
+          <widget class="QPushButton" name="browseImageButton">
+           <property name="text">
+            <string>浏览</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item row="4" column="0">
+        <widget class="QLabel" name="createTimeLabel">
+         <property name="text">
+          <string>创建时间：</string>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="1">
+        <widget class="QLineEdit" name="createTimeEdit">
+         <property name="readOnly">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="0">
+        <widget class="QLabel" name="principleTypeLabel">
+         <property name="text">
+          <string>原理类型：</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="1">
+        <widget class="QLineEdit" name="principleTypeEdit"/>
+       </item>
+       <item row="6" column="0">
+        <widget class="QLabel" name="authorLabel">
+         <property name="text">
+          <string>作者：</string>
+         </property>
+        </widget>
+       </item>
+       <item row="6" column="1">
+        <widget class="QLineEdit" name="authorEdit"/>
+       </item>
+       <item row="7" column="0">
+        <widget class="QLabel" name="descriptionLabel">
+         <property name="text">
+          <string>原理描述：</string>
+         </property>
+        </widget>
+       </item>
+       <item row="7" column="1">
+        <widget class="QTextEdit" name="descriptionEdit">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>200</height>
+          </size>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <!-- 涉及模块Tab -->
+     <widget class="QWidget" name="moduleTab">
+      <attribute name="title">
+       <string>📦 涉及模块</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="moduleLayout">
+       <item>
+        <layout class="QHBoxLayout" name="moduleButtonLayout">
+         <item>
+          <widget class="QPushButton" name="addModuleBtn">
+           <property name="text">
+            <string>添加模块</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="editModuleBtn">
+           <property name="text">
+            <string>编辑模块</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="deleteModuleBtn">
+           <property name="text">
+            <string>删除模块</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="moduleButtonSpacer">
+           <property name="orientation">
+            <enum>Qt::Horizontal</enum>
+           </property>
+          </spacer>
+         </item>
+         <item>
+          <widget class="QPushButton" name="saveModuleBtn">
+           <property name="text">
+            <string>保存模块</string>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">background-color: #9b59b6; color: white; font-weight: bold;</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QTableView" name="moduleTableView">
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <!-- 应用项目Tab -->
+     <widget class="QWidget" name="projectTab">
+      <attribute name="title">
+       <string>📋 应用项目</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="projectLayout">
+       <item>
+        <layout class="QHBoxLayout" name="projectButtonLayout">
+         <item>
+          <widget class="QPushButton" name="addProjectBtn">
+           <property name="text">
+            <string>添加项目</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="editProjectBtn">
+           <property name="text">
+            <string>编辑项目</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="deleteProjectBtn">
+           <property name="text">
+            <string>删除项目</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="projectButtonSpacer">
+           <property name="orientation">
+            <enum>Qt::Horizontal</enum>
+           </property>
+          </spacer>
+         </item>
+         <item>
+          <widget class="QPushButton" name="saveProjectBtn">
+           <property name="text">
+            <string>保存项目</string>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">background-color: #27ae60; color: white; font-weight: bold;</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QTableView" name="projectTableView">
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <!-- 工作流程Tab -->
+     <widget class="QWidget" name="workflowTab">
+      <attribute name="title">
+       <string>⚙ 工作流程</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="workflowLayout">
+       <item>
+        <layout class="QHBoxLayout" name="workflowButtonLayout">
+         <item>
+          <widget class="QPushButton" name="addWorkflowBtn">
+           <property name="text">
+            <string>添加步骤</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="editWorkflowBtn">
+           <property name="text">
+            <string>编辑步骤</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="deleteWorkflowBtn">
+           <property name="text">
+            <string>删除步骤</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="workflowButtonSpacer">
+           <property name="orientation">
+            <enum>Qt::Horizontal</enum>
+           </property>
+          </spacer>
+         </item>
+         <item>
+          <widget class="QPushButton" name="saveWorkflowBtn">
+           <property name="text">
+            <string>保存流程</string>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">background-color: #3498db; color: white; font-weight: bold;</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QTableView" name="workflowTableView">
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <!-- 更改记录Tab -->
+     <widget class="QWidget" name="changeRecordTab">
+      <attribute name="title">
+       <string>📅 更改记录</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="changeRecordLayout">
+       <item>
+        <layout class="QHBoxLayout" name="changeRecordButtonLayout">
+         <item>
+          <widget class="QPushButton" name="addChangeRecordBtn">
+           <property name="text">
+            <string>添加记录</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="editChangeRecordBtn">
+           <property name="text">
+            <string>编辑记录</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="deleteChangeRecordBtn">
+           <property name="text">
+            <string>删除记录</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="changeRecordButtonSpacer">
+           <property name="orientation">
+            <enum>Qt::Horizontal</enum>
+           </property>
+          </spacer>
+         </item>
+         <item>
+          <widget class="QPushButton" name="saveChangeRecordBtn">
+           <property name="text">
+            <string>保存记录</string>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">background-color: #f39c12; color: white; font-weight: bold;</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QTableView" name="changeRecordTableView">
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+   <item>
+    <widget class="QDialogButtonBox" name="buttonBox">
+     <property name="orientation">
+      <enum>Qt::Horizontal</enum>
+     </property>
+     <property name="standardButtons">
+      <set>QDialogButtonBox::Cancel|QDialogButtonBox::Save</set>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

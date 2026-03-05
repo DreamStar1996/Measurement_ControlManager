@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Cabinet_ProductDetail</class>
+ <widget class="QDialog" name="Cabinet_ProductDetail">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1200</width>
+    <height>800</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>产品详情</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QTabWidget" name="tabWidget">
+     <property name="currentIndex">
+      <number>0</number>
+     </property>
+     <widget class="QWidget" name="productInfoTab">
+      <attribute name="title">
+       <string>产品信息</string>
+      </attribute>
+      <layout class="QHBoxLayout" name="horizontalLayout">
+       <item>
+        <layout class="QVBoxLayout" name="verticalLayout_2">
+         <item>
+          <widget class="QGroupBox" name="basicInfoGroupBox">
+           <property name="title">
+            <string>基本信息</string>
+           </property>
+           <layout class="QFormLayout" name="formLayout">
+            <item row="0" column="0">
+             <widget class="QLabel" name="productIdLabel">
+              <property name="text">
+               <string>产品ID：</string>
+              </property>
+             </widget>
+            </item>
+            <item row="0" column="1">
+             <widget class="QLineEdit" name="productIdEdit"/>
+            </item>
+            <item row="1" column="0">
+             <widget class="QLabel" name="productNameLabel">
+              <property name="text">
+               <string>产品名称：</string>
+              </property>
+             </widget>
+            </item>
+            <item row="1" column="1">
+             <widget class="QLineEdit" name="productNameEdit"/>
+            </item>
+            <item row="2" column="0">
+             <widget class="QLabel" name="authorLabel">
+              <property name="text">
+               <string>作者：</string>
+              </property>
+             </widget>
+            </item>
+            <item row="2" column="1">
+             <widget class="QLineEdit" name="authorEdit"/>
+            </item>
+            <item row="3" column="0">
+             <widget class="QLabel" name="companyLabel">
+              <property name="text">
+               <string>定制公司：</string>
+              </property>
+             </widget>
+            </item>
+            <item row="3" column="1">
+             <widget class="QLineEdit" name="companyEdit"/>
+            </item>
+            <item row="4" column="0">
+             <widget class="QLabel" name="createTimeLabel">
+              <property name="text">
+               <string>创建时间：</string>
+              </property>
+             </widget>
+            </item>
+            <item row="4" column="1">
+             <widget class="QLineEdit" name="createTimeEdit"/>
+            </item>
+            <item row="5" column="0">
+             <widget class="QLabel" name="cabinetTypeLabel">
+              <property name="text">
+               <string>机柜类型：</string>
+              </property>
+             </widget>
+            </item>
+            <item row="5" column="1">
+             <widget class="QLineEdit" name="cabinetTypeEdit"/>
+            </item>
+            <item row="6" column="0">
+             <widget class="QLabel" name="currentVersionLabel">
+              <property name="text">
+               <string>当前版本：</string>
+              </property>
+             </widget>
+            </item>
+            <item row="6" column="1">
+             <widget class="QLineEdit" name="currentVersionEdit"/>
+            </item>
+           </layout>
+          </widget>
+         </item>
+         <item>
+          <widget class="QGroupBox" name="descriptionGroupBox">
+           <property name="title">
+            <string>产品描述</string>
+           </property>
+           <layout class="QVBoxLayout" name="verticalLayout_3">
+            <item>
+             <widget class="QTextEdit" name="descriptionEdit">
+              <property name="readOnly">
+               <bool>true</bool>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QGroupBox" name="imageGroupBox">
+         <property name="title">
+          <string>产品图片</string>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayout_4">
+          <item>
+           <widget class="QWidget" name="imageContainer" native="true">
+            <property name="minimumSize">
+             <size>
+              <width>400</width>
+              <height>300</height>
+             </size>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="changeRecordTab">
+      <attribute name="title">
+       <string>更改记录</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayout_5">
+       <item>
+        <widget class="QTableView" name="tableView"/>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

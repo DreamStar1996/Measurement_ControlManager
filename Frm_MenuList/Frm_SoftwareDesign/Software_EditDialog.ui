@@ -1,0 +1,620 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Software_EditDialog</class>
+ <widget class="QDialog" name="Software_EditDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>900</width>
+    <height>650</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>编辑软件信息</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QTabWidget" name="tabWidget">
+     <property name="currentIndex">
+      <number>0</number>
+     </property>
+     
+     <!-- Tab 1: 基本信息 -->
+     <widget class="QWidget" name="tabBasic">
+      <attribute name="title">
+       <string>基本信息</string>
+      </attribute>
+      <layout class="QGridLayout" name="gridLayoutBasic">
+       <item row="0" column="0">
+        <widget class="QLabel" name="labSoftwareId">
+         <property name="text">
+          <string>软件ID</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="editSoftwareId">
+         <property name="readOnly">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="2">
+        <widget class="QLabel" name="labSoftwareName">
+         <property name="text">
+          <string>软件名称 *</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="3">
+        <widget class="QLineEdit" name="editSoftwareName">
+         <property name="placeholderText">
+          <string>必填</string>
+         </property>
+        </widget>
+       </item>
+       
+       <item row="1" column="0">
+        <widget class="QLabel" name="labAuthor">
+         <property name="text">
+          <string>作者</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QLineEdit" name="editAuthor"/>
+       </item>
+       <item row="1" column="2">
+        <widget class="QLabel" name="labSoftwareType">
+         <property name="text">
+          <string>软件类型</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="3">
+        <widget class="QComboBox" name="comboSoftwareType">
+         <property name="editable">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       
+       <item row="2" column="0">
+        <widget class="QLabel" name="labCompilerEnv">
+         <property name="text">
+          <string>编译器环境</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="1" colspan="3">
+        <widget class="QLineEdit" name="editCompilerEnv">
+         <property name="placeholderText">
+          <string>如: Qt 5.15 + MSVC2019, VS2019 + MFC</string>
+         </property>
+        </widget>
+       </item>
+       
+       <item row="3" column="0">
+        <widget class="QLabel" name="labCurrentVersion">
+         <property name="text">
+          <string>当前版本</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <widget class="QLineEdit" name="editCurrentVersion">
+         <property name="placeholderText">
+          <string>V1.0</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="2">
+        <widget class="QLabel" name="labLaunchType">
+         <property name="text">
+          <string>启动方式</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="3">
+        <widget class="QComboBox" name="comboLaunchType"/>
+       </item>
+       
+       <item row="4" column="0">
+        <widget class="QLabel" name="labExePath">
+         <property name="text">
+          <string>程序路径</string>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="1" colspan="2">
+        <widget class="QLineEdit" name="editExePath">
+         <property name="placeholderText">
+          <string>exe程序完整路径</string>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="3">
+        <widget class="QPushButton" name="btnBrowseExe">
+         <property name="text">
+          <string>浏览...</string>
+         </property>
+        </widget>
+       </item>
+       
+       <item row="5" column="0">
+        <widget class="QLabel" name="labLaunchArgs">
+         <property name="text">
+          <string>启动参数</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="1" colspan="3">
+        <widget class="QLineEdit" name="editLaunchArgs">
+         <property name="placeholderText">
+          <string>命令行参数，如: --mode table -port COM3</string>
+         </property>
+        </widget>
+       </item>
+       
+       <item row="6" column="0">
+        <widget class="QLabel" name="labWorkingDir">
+         <property name="text">
+          <string>工作目录</string>
+         </property>
+        </widget>
+       </item>
+       <item row="6" column="1" colspan="2">
+        <widget class="QLineEdit" name="editWorkingDir">
+         <property name="placeholderText">
+          <string>留空则使用程序所在目录</string>
+         </property>
+        </widget>
+       </item>
+       <item row="6" column="3">
+        <widget class="QPushButton" name="btnBrowseWorkDir">
+         <property name="text">
+          <string>浏览...</string>
+         </property>
+        </widget>
+       </item>
+       
+       <item row="7" column="0">
+        <widget class="QLabel" name="labImagePath">
+         <property name="text">
+          <string>软件图片</string>
+         </property>
+        </widget>
+       </item>
+       <item row="7" column="1" colspan="2">
+        <widget class="QLineEdit" name="editImagePath">
+         <property name="placeholderText">
+          <string>截图或图标路径</string>
+         </property>
+        </widget>
+       </item>
+       <item row="7" column="3">
+        <widget class="QPushButton" name="btnBrowseImage">
+         <property name="text">
+          <string>浏览...</string>
+         </property>
+        </widget>
+       </item>
+       
+       <item row="8" column="0">
+        <widget class="QLabel" name="labDescription">
+         <property name="text">
+          <string>软件描述</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignTop</set>
+         </property>
+        </widget>
+       </item>
+       <item row="8" column="1" colspan="3">
+        <widget class="QPlainTextEdit" name="editDescription">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>80</height>
+          </size>
+         </property>
+         <property name="placeholderText">
+          <string>简要描述软件功能...</string>
+         </property>
+        </widget>
+       </item>
+       
+       <item row="9" column="0" colspan="4">
+        <widget class="QPushButton" name="btnTestLaunch">
+         <property name="text">
+          <string>测试启动</string>
+         </property>
+         <property name="toolTip">
+          <string>测试程序是否能正常启动</string>
+         </property>
+        </widget>
+       </item>
+       
+       <item row="10" column="0" colspan="4">
+        <spacer name="verticalSpacerBasic">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+        </spacer>
+       </item>
+      </layout>
+     </widget>
+     
+     <!-- Tab 2: 开发者信息 -->
+     <widget class="QWidget" name="tabDeveloper">
+      <attribute name="title">
+       <string>开发者信息</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayoutDev">
+       <item>
+        <widget class="QFrame" name="frameDeveloperToolbar">
+         <layout class="QHBoxLayout" name="horizontalLayoutDevTool">
+          <item>
+           <widget class="QPushButton" name="btnAddDeveloper">
+            <property name="text">
+             <string>新增</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnEditDeveloper">
+            <property name="text">
+             <string>编辑</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnDeleteDeveloper">
+            <property name="text">
+             <string>删除</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="horizontalSpacerDev">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+           </spacer>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QTableView" name="tableDeveloper">
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+         <property name="editTriggers">
+          <set>QAbstractItemView::DoubleClicked|QAbstractItemView::EditKeyPressed</set>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     
+     <!-- Tab 3: 应用项目 -->
+     <widget class="QWidget" name="tabProject">
+      <attribute name="title">
+       <string>应用项目</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayoutProj">
+       <item>
+        <widget class="QFrame" name="frameProjectToolbar">
+         <layout class="QHBoxLayout" name="horizontalLayoutProjTool">
+          <item>
+           <widget class="QPushButton" name="btnAddProject">
+            <property name="text">
+             <string>新增</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnEditProject">
+            <property name="text">
+             <string>编辑</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnDeleteProject">
+            <property name="text">
+             <string>删除</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="horizontalSpacerProj">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+           </spacer>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QTableView" name="tableProject">
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+         <property name="editTriggers">
+          <set>QAbstractItemView::DoubleClicked|QAbstractItemView::EditKeyPressed</set>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     
+     <!-- Tab 4: 更改记录 -->
+     <widget class="QWidget" name="tabChangeRecord">
+      <attribute name="title">
+       <string>更改记录</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayoutChange">
+       <item>
+        <widget class="QFrame" name="frameChangeToolbar">
+         <layout class="QHBoxLayout" name="horizontalLayoutChangeTool">
+          <item>
+           <widget class="QPushButton" name="btnAddChangeRecord">
+            <property name="text">
+             <string>新增版本</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnEditChangeRecord">
+            <property name="text">
+             <string>编辑</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnDeleteChangeRecord">
+            <property name="text">
+             <string>删除</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="horizontalSpacerChange">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+           </spacer>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QTableView" name="tableChangeRecord">
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+         <property name="editTriggers">
+          <set>QAbstractItemView::DoubleClicked|QAbstractItemView::EditKeyPressed</set>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     
+     <!-- Tab 5: 软件详情 -->
+     <widget class="QWidget" name="tabDetail">
+      <attribute name="title">
+       <string>软件详情</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayoutDetail">
+       <item>
+        <widget class="QScrollArea" name="scrollAreaDetail">
+         <property name="widgetResizable">
+          <bool>true</bool>
+         </property>
+         <widget class="QWidget" name="scrollAreaWidgetContents">
+          <layout class="QFormLayout" name="formLayoutDetail">
+           <item row="0" column="0">
+            <widget class="QLabel" name="labTechnicalParams">
+             <property name="text">
+              <string>技术参数</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="1">
+            <widget class="QPlainTextEdit" name="editTechnicalParams">
+             <property name="minimumSize">
+              <size>
+               <width>0</width>
+               <height>60</height>
+              </size>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QLabel" name="labDesignFeatures">
+             <property name="text">
+              <string>设计特点</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QPlainTextEdit" name="editDesignFeatures">
+             <property name="minimumSize">
+              <size>
+               <width>0</width>
+               <height>60</height>
+              </size>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="0">
+            <widget class="QLabel" name="labApplicationScenarios">
+             <property name="text">
+              <string>应用场景</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="1">
+            <widget class="QPlainTextEdit" name="editApplicationScenarios">
+             <property name="minimumSize">
+              <size>
+               <width>0</width>
+               <height>60</height>
+              </size>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="0">
+            <widget class="QLabel" name="labMaintenanceInfo">
+             <property name="text">
+              <string>维护信息</string>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="1">
+            <widget class="QPlainTextEdit" name="editMaintenanceInfo">
+             <property name="minimumSize">
+              <size>
+               <width>0</width>
+               <height>60</height>
+              </size>
+             </property>
+            </widget>
+           </item>
+           <item row="4" column="0">
+            <widget class="QLabel" name="labSafetyRequirements">
+             <property name="text">
+              <string>安全要求</string>
+             </property>
+            </widget>
+           </item>
+           <item row="4" column="1">
+            <widget class="QPlainTextEdit" name="editSafetyRequirements">
+             <property name="minimumSize">
+              <size>
+               <width>0</width>
+               <height>60</height>
+              </size>
+             </property>
+            </widget>
+           </item>
+           <item row="5" column="0">
+            <widget class="QLabel" name="labInstallationGuide">
+             <property name="text">
+              <string>安装指南</string>
+             </property>
+            </widget>
+           </item>
+           <item row="5" column="1">
+            <widget class="QPlainTextEdit" name="editInstallationGuide">
+             <property name="minimumSize">
+              <size>
+               <width>0</width>
+               <height>60</height>
+              </size>
+             </property>
+            </widget>
+           </item>
+           <item row="6" column="0">
+            <widget class="QLabel" name="labOperationManual">
+             <property name="text">
+              <string>操作手册</string>
+             </property>
+            </widget>
+           </item>
+           <item row="6" column="1">
+            <widget class="QPlainTextEdit" name="editOperationManual">
+             <property name="minimumSize">
+              <size>
+               <width>0</width>
+               <height>60</height>
+              </size>
+             </property>
+            </widget>
+           </item>
+           <item row="7" column="0">
+            <widget class="QLabel" name="labDependencies">
+             <property name="text">
+              <string>依赖项</string>
+             </property>
+            </widget>
+           </item>
+           <item row="7" column="1">
+            <widget class="QPlainTextEdit" name="editDependencies">
+             <property name="minimumSize">
+              <size>
+               <width>0</width>
+               <height>60</height>
+              </size>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnSaveDetail">
+         <property name="text">
+          <string>保存详情</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+   
+   <!-- 底部按钮 -->
+   <item>
+    <widget class="QFrame" name="frameButtons">
+     <property name="frameShape">
+      <enum>QFrame::StyledPanel</enum>
+     </property>
+     <layout class="QHBoxLayout" name="horizontalLayoutButtons">
+      <item>
+       <spacer name="horizontalSpacerButtons">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnSave">
+        <property name="minimumSize">
+         <size>
+          <width>100</width>
+          <height>30</height>
+         </size>
+        </property>
+        <property name="text">
+         <string>保存</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnCancel">
+        <property name="minimumSize">
+         <size>
+          <width>100</width>
+          <height>30</height>
+         </size>
+        </property>
+        <property name="text">
+         <string>取消</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
